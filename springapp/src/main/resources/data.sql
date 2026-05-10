@@ -1,0 +1,1 @@
+-- MongoDB is used. This file is intentionally empty.
